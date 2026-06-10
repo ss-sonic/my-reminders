@@ -1,0 +1,20 @@
+{
+  "reminders": [
+    {
+      "id": "task-1781092616117-h2x4oj",
+      "title": "Swimming",
+      "days": ["Wednesday", "Thursday"],
+      "time": "18:00",
+      "timezone": "Asia/Kolkata",
+      "recurrence": "0 18 * * 3,4"
+    },
+    {
+      "id": "task-1781092654290-qhn51f",
+      "title": "Take medicine",
+      "days": ["Monday", "Saturday"],
+      "time": "19:00",
+      "timezone": "Asia/Kolkata",
+      "recurrence": "0 19 * * 1,6"
+    }
+  ]
+}
