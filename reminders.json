@@ -15,6 +15,14 @@
       "time": "19:00",
       "timezone": "Asia/Kolkata",
       "recurrence": "0 19 * * 1,6"
+    },
+    {
+      "id": "task-1781094317038-d1ckf9",
+      "title": "Gym",
+      "days": ["Wednesday"],
+      "time": "11:00",
+      "timezone": "Asia/Kolkata",
+      "recurrence": "0 11 * * 3"
     }
   ]
 }
